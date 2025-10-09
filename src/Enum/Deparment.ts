@@ -1,2 +1,7 @@
-export type Department = "IT" | "HR" | "SALES" | "MARKETING";
+export enum Department {
+  IT = "IT",
+  HR = "HR", 
+  SALES = "SALES",
+  MARKETING = "MARKETING"
+}
 
