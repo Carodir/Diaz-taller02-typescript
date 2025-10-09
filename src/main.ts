@@ -26,6 +26,6 @@ async function main(): Promise<void> {
   }
 }
 
-// 🟣 Ejecutar la función principal
+// 
 main();
 
