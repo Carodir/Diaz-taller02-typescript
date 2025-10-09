@@ -1,4 +1,4 @@
-import type { User } from "../interfaces/user";
+import type { User } from "../interfaces/user.ts";
 
 export class ApiService {
   private apiUrl = "https://dummyjson.com/users";

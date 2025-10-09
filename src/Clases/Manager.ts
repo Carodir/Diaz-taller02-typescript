@@ -1,6 +1,6 @@
-import type { User } from "../interfaces/user";
-import { Department } from "../Enum/Deparment";
-import { Employee } from "./Employee";
+import type { User } from "../interfaces/user.ts";
+import { Department } from "../Enum/Deparment.ts";
+import { Employee } from "./Employee.ts";
 
 export class Manager extends Employee {
   private teamSize: number;

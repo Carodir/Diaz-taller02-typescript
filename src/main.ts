@@ -1,5 +1,5 @@
-import { ApiService } from "./Services/ApiService";
-import { EmployeeService } from "./Services/EmployeeService";
+import { ApiService } from "./Services/ApiService.ts";
+import { EmployeeService } from "./Services/EmployeeService.ts";
 
 async function main(): Promise<void> {
   try {

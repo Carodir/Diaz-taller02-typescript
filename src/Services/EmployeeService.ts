@@ -1,8 +1,9 @@
-import { Employee } from "../Clases/Employee";
-import { Developer } from "../Clases/Developer";
-import { Manager } from "../Clases/Manager";
-import { ApiService } from "./ApiService";
-import type { User } from "../interfaces/user";
+import { Employee } from "../Clases/Employee.ts";
+import { Developer } from "../Clases/Developer.ts";
+import { Manager } from "../Clases/Manager.ts";
+import { ApiService } from "./ApiService.ts";
+import type { User } from "../interfaces/user.ts";
+import { Department } from "../Enum/Deparment.ts";
 
 export class EmployeeService {
   private employees: Employee[] = [];
@@ -21,7 +22,7 @@ export class EmployeeService {
       
       const dev1 = new Developer(users[0], 1, ["JavaScript", "TypeScript"]);
       const dev2 = new Developer(users[1], 2, ["Python"]);
-      const manager = new Manager(users[2], 3, "IT" as any, 5); 
+      const manager = new Manager(users[2], 3, Department.IT, 5); 
 
       this.employees.push(dev1, dev2, manager);
     } catch (error) {
@@ -31,7 +32,7 @@ export class EmployeeService {
 
   
   getEmployeeById(id: number): Employee | undefined {
-    return this.employees.find(e => (e as any).id === id);
+    return this.employees.find(emp => (emp as unknown as { id: number }).id === id);
   }
 
 

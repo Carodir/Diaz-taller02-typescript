@@ -1,12 +1,12 @@
-import type { User } from "../interfaces/user";
-
-import { Employee } from "./Employee";
+import type { User } from "../interfaces/user.ts";
+import { Department } from "../Enum/Deparment.ts";
+import { Employee } from "./Employee.ts";
 
 export class Developer extends Employee {
   private programmingLanguages: string[];
 
   constructor(user: User, id: number, languages: string[]) {
-    super(user, id, "IT");
+    super(user, id, Department.IT);
     this.programmingLanguages = languages;
   }
 

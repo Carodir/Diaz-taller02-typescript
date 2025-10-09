@@ -1,5 +1,5 @@
-import type { User } from "../interfaces/user";
-import type { Department } from "../Enum/Deparment";
+import type { User } from "../interfaces/user.ts";
+import type { Department } from "../Enum/Deparment.ts";
 
 
 export abstract class Employee {
